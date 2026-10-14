@@ -1,92 +1,43 @@
 <div align="center">
-  <img src="https://readme-typing-svg.herokuapp.com/?lines=Hello,+I'm+rvph+👋;Full-stack+Developer;Founder+of+Up+In+Town&center=true&width=380&height=50">
+  <img src="https://readme-typing-svg.demolab.com?font=Inter+Tight&weight=600&size=26&duration=3200&pause=900&color=9261FF&center=true&vCenter=true&width=520&height=50&lines=Hi%2C+I'm+Rapha%C3%ABl+%F0%9F%91%8B;Developer+based+in+Belgium;Founder+of+UpInTown;Building+tools+for+small+businesses" alt="Hi, I'm Raphaël" />
 </div>
-
-## Founder & Developer at [UpInTown](https://upintown.dev)
-
-I'm a developer based in Belgium, passionate about creating innovative solutions through code. I specialize in full-stack development with a focus on scalable, user-friendly applications. 
-
-<img align="right" width="300" src="https://raw.githubusercontent.com/gist/patevs/b007a0e98fb216438d4cbf559fac4166/raw/88f20c9d749d756be63f22b09f3c4ac570bc5101/programming.gif" alt="Coding">
-
-<div align="left">
-  <img src="https://komarev.com/ghpvc/?username=rvph10&color=blueviolet&style=flat-square&label=Profile+Views" alt="Profile views">
-</div>
-
-[![BuyMeACoffee](https://img.shields.io/badge/Buy%20Me%20a%20Coffee-ffdd00?style=for-the-badge&logo=buy-me-a-coffee&logoColor=black)](https://buymeacoffee.com/rvph) 
-
-### 🚀 About Me
-
-- 🔭 Currently building [Up In Town](https://upintown.dev), a development enterprise focused on innovative web solutions
-- 💡 Always exploring new technologies and methodologies to enhance development workflows
-- 🌍 Based in Belgium, working globally
-- 📫 Reach me at: contact@upintown.dev
-
-<br>
-
-### 🎵 Currently Listening To
-<div align="center">
-  <a href="https://rvph.pythonanywhere.com/">
-    <img src="https://rvph.pythonanywhere.com?theme=dark&eq_color=rainbow" alt="Spotify Now Playing" width="400" />
-  </a>
-</div>
-
-<h3 align="center">💻 Tech Stack</h3>
 
 <p align="center">
-  <!-- Frontend -->
-  <img src="https://img.shields.io/badge/-React-61DAFB?style=for-the-badge&logo=react&logoColor=black" />
-  <img src="https://img.shields.io/badge/-Next.js-000000?style=for-the-badge&logo=next.js&logoColor=white" />
-  <img src="https://img.shields.io/badge/-TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white" />
-  <img src="https://img.shields.io/badge/-JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" />
-  <img src="https://img.shields.io/badge/-TailwindCSS-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white" />
-  <img src="https://img.shields.io/badge/-HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" />
-  <img src="https://img.shields.io/badge/-CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" />
-  <!-- Backend -->
-  <img src="https://img.shields.io/badge/-Node.js-339933?style=for-the-badge&logo=node.js&logoColor=white" />
-  <img src="https://img.shields.io/badge/-NestJS-E0234E?style=for-the-badge&logo=nestjs&logoColor=white" />
-  <img src="https://img.shields.io/badge/-Express-000000?style=for-the-badge&logo=express&logoColor=white" />
-  <img src="https://img.shields.io/badge/-Python-3776AB?style=for-the-badge&logo=python&logoColor=white" />
-  <img src="https://img.shields.io/badge/-Java-007396?style=for-the-badge&logo=java&logoColor=white" />
-  <img src="https://img.shields.io/badge/-C-A8B9CC?style=for-the-badge&logo=c&logoColor=black" />
-  <!-- Database & DevOps -->
-  <img src="https://img.shields.io/badge/-PostgreSQL-336791?style=for-the-badge&logo=postgresql&logoColor=white" />
-  <img src="https://img.shields.io/badge/-Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white" />
-  <img src="https://img.shields.io/badge/-GitHub_Actions-2088FF?style=for-the-badge&logo=github-actions&logoColor=white" />
+  <a href="https://upintown.dev"><img src="https://img.shields.io/badge/upintown.dev-000000?style=flat-square" alt="Website" /></a>
+  <a href="mailto:hey@upintown.dev"><img src="https://img.shields.io/badge/hey@upintown.dev-000000?style=flat-square&logo=maildotru&logoColor=white" alt="Email" /></a>
+  <a href="https://www.linkedin.com/in/raphael-genu"><img src="https://img.shields.io/badge/LinkedIn-000000?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+  <a href="https://www.instagram.com/upintown.dev"><img src="https://img.shields.io/badge/@upintown.dev-000000?style=flat-square&logo=instagram&logoColor=white" alt="Instagram" /></a>
+  <img src="https://komarev.com/ghpvc/?username=rvph10&color=60bf08&style=flat-square&label=views" alt="Profile views" />
 </p>
 
-<h3 align="center">📊 GitHub Statistics</h3>
+### About me
 
-<div align="center">
-  <img height="180em" src="https://github-readme-stats.vercel.app/api?username=rvph10&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" />
-  <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs?username=rvph10&locale=en&hide_title=false&layout=compact&card_width=320&langs_count=6&theme=tokyonight&hide_border=true" />
-</div>
+I run [UpInTown](https://upintown.dev), where I build and look after websites, professional email and Google presence for small businesses, for a fixed monthly price.
 
-<h3 align="center">🔗 Connect With Me</h3>
+Most of my work starts from a real problem a business owner has: a customer calling to ask if their repair is ready, Google reviews left unanswered, a site nobody updates. Outside of that I like hardware and self-hosting.
+
+### What I'm building
+
+- **[readyyet](https://github.com/rvph10/readyyet)**: lets repair shops, dry cleaners and other drop-off businesses show customers where their item is, with no phone calls and no customer account. *Early, API only.*
+- **[google_reviewer](https://github.com/rvph10/google_reviewer)**: drafts replies to Google reviews in the reviewer's language, posts the positive ones and sends anything sensitive to a human for approval.
+- **[gosst](https://github.com/rvph10/gosst)**: a small ESP32-S3 device that acts as the physical "head" of an AI agent running in the cloud. Firmware runs, server in progress.
+- **[blackbox](https://github.com/rvph10/blackbox)**: a homelab media server shared with family and friends, self-regulating on bandwidth and run from a Discord bot.
+- **[upintown](https://github.com/rvph10/upintown)**: the UpInTown website, bilingual (FR/EN).
+
+### Tools I use most
+
 <p align="center">
-  <a href="https://discord.com/users/rvph10" target="_blank">
-    <img src="https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Discord" />
-  </a>
-  <a href="https://instagram.com/rvph._" target="_blank">
-    <img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" />
-  </a>
-  <a href="mailto:contact@upintown.dev">
-    <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
-  </a>
-  <a href="https://upintown.dev">
-    <img src="https://img.shields.io/badge/Website-4285F4?style=for-the-badge&logo=google-chrome&logoColor=white" alt="Website" />
-  </a>
+  <img src="https://skillicons.dev/icons?i=ts,astro,tailwind,nestjs,nodejs,python,cpp,postgres,docker,linux&theme=dark" alt="TypeScript, Astro, Tailwind, NestJS, Node.js, Python, C++, PostgreSQL, Docker, Linux" />
 </p>
 
-<div align="center">
-  
-  ![](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=radical)
+### GitHub
 
-</div>
+<p align="center">
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=rvph10&show_icons=true&count_private=true&hide_border=true&bg_color=000000&title_color=60bf08&text_color=f2f2f2&icon_color=9261ff&border_radius=16" alt="GitHub stats" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs?username=rvph10&layout=compact&langs_count=6&hide_border=true&bg_color=000000&title_color=60bf08&text_color=f2f2f2&border_radius=16" alt="Top languages" />
+</p>
 
----
-
-⭐️ From [rvph](https://github.com/rvph10)
-
-<div align="center">
-  <img src="https://raw.githubusercontent.com/platane/snk/output/github-contribution-grid-snake-dark.svg" alt="Snake animation" />
-</div>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/rvph10/rvph10/output/github-snake-dark.svg" />
+  <img src="https://raw.githubusercontent.com/rvph10/rvph10/output/github-snake.svg" alt="Contribution snake" />
+</picture>
