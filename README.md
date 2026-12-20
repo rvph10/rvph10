@@ -38,8 +38,3 @@ Client sites live in the [@upintown-dev](https://github.com/upintown-dev) organi
   <img height="165" src="https://github-readme-stats.vercel.app/api?username=rvph10&show_icons=true&count_private=true&hide_border=true&bg_color=000000&title_color=60bf08&text_color=f2f2f2&icon_color=9261ff&border_radius=16" alt="GitHub stats" />
   <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs?username=rvph10&layout=compact&langs_count=6&hide_border=true&bg_color=000000&title_color=60bf08&text_color=f2f2f2&border_radius=16" alt="Top languages" />
 </p>
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/rvph10/rvph10/output/github-snake-dark.svg" />
-  <img src="https://raw.githubusercontent.com/rvph10/rvph10/output/github-snake.svg" alt="Contribution snake" />
-</picture>
