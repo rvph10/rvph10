@@ -1,16 +1,4 @@
-<div align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Inter+Tight&weight=600&size=26&duration=3200&pause=900&color=9261FF&center=true&vCenter=true&width=520&height=50&lines=Hi%2C+I'm+Rapha%C3%ABl+%F0%9F%91%8B;Developer+based+in+Belgium;Founder+of+UpInTown;Building+tools+for+small+businesses" alt="Hi, I'm Raphaël" />
-</div>
-
-<p align="center">
-  <a href="https://upintown.dev"><img src="https://img.shields.io/badge/upintown.dev-000000?style=flat-square" alt="Website" /></a>
-  <a href="mailto:hey@upintown.dev"><img src="https://img.shields.io/badge/hey@upintown.dev-000000?style=flat-square&logo=maildotru&logoColor=white" alt="Email" /></a>
-  <a href="https://www.linkedin.com/in/raphael-genu"><img src="https://img.shields.io/badge/LinkedIn-000000?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-  <a href="https://www.instagram.com/upintown.dev"><img src="https://img.shields.io/badge/@upintown.dev-000000?style=flat-square&logo=instagram&logoColor=white" alt="Instagram" /></a>
-  <img src="https://komarev.com/ghpvc/?username=rvph10&color=60bf08&style=flat-square&label=views" alt="Profile views" />
-</p>
-
-### About me
+<img src="assets/banner.svg" width="100%" alt="Raphaël, Brussels. Websites and tools for small businesses." />
 
 I run [UpInTown](https://upintown.dev), where I build and look after websites, professional email and Google presence for small businesses, for a fixed monthly price.
 
@@ -18,23 +6,19 @@ Most of my work starts from a real problem a business owner has: a customer call
 
 ### What I'm building
 
-- **[readyyet](https://github.com/rvph10/readyyet)**: lets repair shops, dry cleaners and other drop-off businesses show customers where their item is, with no phone calls and no customer account. *Early, API only.*
-- **[google_reviewer](https://github.com/rvph10/google_reviewer)**: drafts replies to Google reviews in the reviewer's language, posts the positive ones and sends anything sensitive to a human for approval.
-- **[gosst](https://github.com/rvph10/gosst)**: a small ESP32-S3 device that acts as the physical "head" of an AI agent running in the cloud. Firmware runs, server in progress.
-- **[blackbox](https://github.com/rvph10/blackbox)**: a homelab media server shared with family and friends, self-regulating on bandwidth and run from a Discord bot.
-- **[upintown](https://github.com/upintown-dev/upintown)**: the UpInTown website, bilingual (FR/EN).
-
-Client sites live in the [@upintown-dev](https://github.com/upintown-dev) organization.
-
-### Tools I use most
-
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=ts,astro,tailwind,nestjs,nodejs,python,cpp,postgres,docker,linux&theme=dark" alt="TypeScript, Astro, Tailwind, NestJS, Node.js, Python, C++, PostgreSQL, Docker, Linux" />
+  <a href="https://github.com/rvph10/readyyet"><img src="assets/readyyet.svg" width="418" alt="readyyet, early stage: repair shops show customers where their item is. No calls, no account." /></a>
+  <a href="https://github.com/rvph10/google_reviewer"><img src="assets/google-reviewer.svg" width="418" alt="google_reviewer: drafts replies to Google reviews. A human approves the sensitive ones." /></a>
+  <a href="https://github.com/rvph10/gosst"><img src="assets/gosst.svg" width="418" alt="gosst, in progress: a small device with eyes, the physical head of an AI agent in the cloud." /></a>
+  <a href="https://github.com/rvph10/blackbox"><img src="assets/blackbox.svg" width="418" alt="blackbox: a media server for family and friends that manages its own bandwidth." /></a>
+  <a href="https://github.com/upintown-dev/upintown"><img src="assets/upintown.svg" width="418" alt="upintown: the UpInTown website, in French and English." /></a>
+  <a href="https://github.com/upintown-dev"><img src="assets/client-sites.svg" width="418" alt="Client sites: sites I build and look after for small businesses, in the upintown-dev organization." /></a>
 </p>
 
-### GitHub
+### What I use
 
-<p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=rvph10&show_icons=true&count_private=true&hide_border=true&bg_color=000000&title_color=60bf08&text_color=f2f2f2&icon_color=9261ff&border_radius=16" alt="GitHub stats" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs?username=rvph10&layout=compact&langs_count=6&hide_border=true&bg_color=000000&title_color=60bf08&text_color=f2f2f2&border_radius=16" alt="Top languages" />
-</p>
+TypeScript, Astro, Tailwind, NestJS and PostgreSQL for the web. Python for automation, C++ on the ESP32. Docker on Linux to run it all.
+
+### Say hello
+
+[upintown.dev](https://upintown.dev) · [hey@upintown.dev](mailto:hey@upintown.dev) · [LinkedIn](https://www.linkedin.com/in/raphael-genu) · [Instagram](https://www.instagram.com/upintown.dev)
