@@ -22,7 +22,9 @@ Most of my work starts from a real problem a business owner has: a customer call
 - **[google_reviewer](https://github.com/rvph10/google_reviewer)**: drafts replies to Google reviews in the reviewer's language, posts the positive ones and sends anything sensitive to a human for approval.
 - **[gosst](https://github.com/rvph10/gosst)**: a small ESP32-S3 device that acts as the physical "head" of an AI agent running in the cloud. Firmware runs, server in progress.
 - **[blackbox](https://github.com/rvph10/blackbox)**: a homelab media server shared with family and friends, self-regulating on bandwidth and run from a Discord bot.
-- **[upintown](https://github.com/rvph10/upintown)**: the UpInTown website, bilingual (FR/EN).
+- **[upintown](https://github.com/upintown-dev/upintown)**: the UpInTown website, bilingual (FR/EN).
+
+Client sites live in the [@upintown-dev](https://github.com/upintown-dev) organization.
 
 ### Tools I use most
 
